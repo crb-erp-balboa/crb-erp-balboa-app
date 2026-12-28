@@ -1,0 +1,8 @@
+{
+  "name": "Central de Repuestos Balboa",
+  "short_name": "CRB ERP/POS",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a"
+}
